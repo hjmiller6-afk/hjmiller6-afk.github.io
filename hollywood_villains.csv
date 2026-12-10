@@ -1,0 +1,428 @@
+year,film_title,villain_name,identity_category,villain_identity,historical_context,villain_group,decade
+1940,Escape,Gestapo / Nazi officials,Nazi / German,Nazi / German,WWII / fascism,Nazi / Axis / fascist,1940
+1940,Foreign Correspondent,European fascist conspirators,Political,Fascist / European,WWII / fascism,Nazi / Axis / fascist,1940
+1940,The Grapes of Wrath,The bank / corporate landowners,Corporate,American corporate institutions,Great Depression,Corporate,1940
+1940,The Great Dictator,Adenoid Hynkel,Political,Fascist dictator / fictionalized Nazi,WWII / fascism,Nazi / Axis / fascist,1940
+1940,The Invisible Man Returns,Griffin,British / domestic,British / domestic,crime,Other foreign,1940
+1940,The Mortal Storm,Nazi authorities,Nazi / German,Nazi / German,WWII / fascism,Nazi / Axis / fascist,1940
+1940,The Sea Hawk,Spanish imperial forces,Spanish / imperial,Spanish / imperial,wartime / imperial conflict,Other foreign,1940
+1941,Man Hunt,Major Quive-Smith,Military/political,Nazi German,WWII,Nazi / Axis / fascist,1940
+1941,Sergeant York,German forces,Military,German military,WWII,Nazi / Axis / fascist,1940
+1941,Suspicion,Johnnie Aysgarth,British domestic / personal,British domestic / personal,domestic thriller,Other foreign,1940
+1941,The Maltese Falcon,Kasper Gutman,Criminal,American criminal,Prewar American crime,Criminal,1940
+1941,The Man Who Came to Dinner,Nazi sympathizers,Nazi / fascist,Nazi / fascist,WWII,Nazi / Axis / fascist,1940
+1941,The Shanghai Gesture,Mother Gin Sling,Chinese / local power (ambiguous),Chinese / local power (ambiguous),colonial / exoticized setting,Other foreign,1940
+1942,Across the Pacific,Japanese agents,Japanese,Japanese,WWII / Pacific,Nazi / Axis / fascist,1940
+1942,Casablanca,Major Heinrich Strasser,Military/political,Nazi German,World War II,Nazi / Axis / fascist,1940
+1942,The Black Swan,pirates,European / colonial,European / colonial,adventure,Other foreign,1940
+1942,The Pied Piper,Nazi occupiers,Military/political,Nazi German,WWII,Nazi / Axis / fascist,1940
+1942,To Be or Not to Be,Nazi occupiers,Military/political,Nazi German,WWII,Nazi / Axis / fascist,1940
+1943,Air Force,Japanese forces,Military,Japanese military,WWII,Nazi / Axis / fascist,1940
+1943,Hangmen Also Die!,Reinhard Heydrich / Nazi authorities,Military/political,Nazi German,WWII,Nazi / Axis / fascist,1940
+1943,Mission to Moscow,Nazi leadership (portrayal),Military/political,Nazi German,World War II,Nazi / Axis / fascist,1940
+1943,Shadow of a Doubt,Uncle Charlie,American domestic,American domestic,crime,American domestic / social,1940
+1943,The Seventh Victim,Cult,Domestic / occult,Domestic / occult,wartime / horror,Nonhuman / AI / fantasy,1940
+1944,Double Indemnity,Walter Neff,American domestic,American domestic,crime,American domestic / social,1940
+1944,The Lodger,Jack the Ripper,British domestic,British domestic,crime,Other foreign,1940
+1944,The Mask of Dimitrios,Dimitrios Makropoulos,Criminal,Greek / international criminal,World War II era,Criminal,1940
+1944,The Ministry of Fear,Nazi agents,Nazi / German,Nazi / German,WWII,Nazi / Axis / fascist,1940
+1944,The Seventh Cross,Nazi authorities,Political,Nazi German,WWII,Nazi / Axis / fascist,1940
+1944,Thirty Seconds Over Tokyo,Japanese military,Military,Japanese,WWII,Nazi / Axis / fascist,1940
+1945,A Walk in the Sun,German forces,Military,German military,WWII,Nazi / Axis / fascist,1940
+1945,"Objective, Burma!",Japanese military forces (antagonistic force),Military,Japanese military,World War II Pacific,Nazi / Axis / fascist,1940
+1945,Spellbound,Dr. Murchison,American institutional,American institutional,psychological thriller,US government / military,1940
+1945,The House on 92nd Street,Nazi espionage network,Nazi / German,Nazi / German,WWII,Nazi / Axis / fascist,1940
+1945,The Spiral Staircase,serial killer,American domestic,American domestic,crime,American domestic / social,1940
+1946,Notorious,Alexander Sebastian,Political,German Nazi collaborator,Postwar Nazi espionage,Nazi / Axis / fascist,1940
+1946,The Big Sleep,Eddie Mars,American organized crime,American organized crime,crime,Criminal,1940
+1946,The Killers,Swedish-American crime gang,American domestic,American domestic,crime,American domestic / social,1940
+1946,The Stranger,Franz Kindler,Political/criminal,Nazi German,Postwar Nazi hunting,Nazi / Axis / fascist,1940
+1947,Crossfire,Monty Montgomery,Domestic extremist,American antisemitic extremist,Postwar antisemitism,American domestic / social,1940
+1947,Out of the Past,Whit Sterling,American domestic,American domestic,crime,American domestic / social,1940
+1947,The Lady from Shanghai,George Grisby,American corporate / criminal,American corporate / criminal,crime,Corporate,1940
+1947,The Macomber Affair,Robert Wilson (antagonistic),American / colonial outlook,American / colonial outlook,postwar,American domestic / social,1940
+1947,The Secret Life of Walter Mitty,Various antagonists,Other,American / domestic comic antagonists,Postwar,American domestic / social,1940
+1948,Berlin Express,Nazi remnants,Nazi / German,Nazi / German,postwar Europe,Nazi / Axis / fascist,1940
+1948,Key Largo,Johnny Rocco,American organized crime,American organized crime,crime,Criminal,1940
+1948,Rope,Brandon Shaw,American domestic,American domestic,crime,American domestic / social,1940
+1948,The Naked City,Criminals,Criminal,American criminals,Postwar urban crime,Criminal,1940
+1948,The Treasure of the Sierra Madre,Gold-driven greed / Fred C. Dobbs,Psychological,American,Postwar / greed,American domestic / social,1940
+1949,Battleground,German forces,Military,German military,WWII,Nazi / Axis / fascist,1940
+1949,The Set-Up,boxing corruption,American institutional,American institutional,crime,US government / military,1940
+1949,The Third Man,Harry Lime,Criminal,British / European criminal,Postwar Europe,Criminal,1940
+1949,Twelve O’clock High,German forces,German military,German military,WWII,Nazi / Axis / fascist,1940
+1949,White Heat,Cody Jarrett,American domestic,American domestic,crime,American domestic / social,1940
+1950,Kiss Tomorrow Goodbye,Ralph Cotter,Criminal,American criminal,Crime,Criminal,1950
+1950,Sunset Boulevard,Norma Desmond,American domestic,American domestic,Hollywood,American domestic / social,1950
+1950,The Asphalt Jungle,criminal gang,American criminal,American criminal,crime,Criminal,1950
+1950,The Damned Don’t Cry,organized crime,American criminal,American criminal,crime,Criminal,1950
+1950,The Gunfighter,The pursuing gunmen / antagonists,Western,American western figures,Western frontier mythology,American domestic / social,1950
+1950,The Men,Institutional barriers / no single villain,Institutional,American institutions,Postwar,US government / military,1950
+1951,Ace in the Hole,Charles Tatum,American domestic,American domestic,media,American domestic / social,1950
+1951,I Was a Communist for the FBI,communist agents,Communist / domestic,Communist / domestic,Cold War,Soviet / Russian / communist,1950
+1951,The Day the Earth Stood Still,human militarism (thematic),American / human,American / human,Cold War / nuclear,American domestic / social,1950
+1951,The Steel Helmet,North Korean forces,Military,North Korean,Korean War,Soviet / Russian / communist,1950
+1951,The Thing from Another World,The alien creature,Sci-fi,Nonhuman extraterrestrial,Cold War / science anxiety,Nonhuman / AI / fantasy,1950
+1952,High Noon,Frank Miller and his gang,Criminal,American criminals,Western / civic cowardice,Criminal,1950
+1952,The Bad and the Beautiful,Jonathan Shields,American corporate,American corporate,Hollywood,Corporate,1950
+1952,The Big Jim McLain,communist network,Communist,Communist,Cold War,Soviet / Russian / communist,1950
+1952,The Prisoner of Zenda,Rupert of Hentzau,European aristocratic,European aristocratic,political adventure,Other foreign,1950
+1952,The Quiet Man,Will Danaher,Other,Irish / local antagonist,Not geopolitical,Other foreign,1950
+1953,Pickup on South Street,Joey,Criminal,American criminal,Cold War espionage,Criminal,1950
+1953,Shane,Wilson,American domestic,American domestic,Western,American domestic / social,1950
+1953,The War of the Worlds,Martian invaders,Other,Alien,Cold War / science fiction,Nonhuman / AI / fantasy,1950
+1953,The Wild One,motorcycle gang,American domestic,American domestic,youth culture,American domestic / social,1950
+1954,Rear Window,Lars Thorwald,American domestic,American domestic,crime,American domestic / social,1950
+1954,Seven Samurai,Bandits,Criminal,Japanese bandits,Historical,Criminal,1950
+1954,The Caine Mutiny,Captain Queeg,Institutional,American military officer,Military authority,US government / military,1950
+1954,Them!,Giant ants,Other,Mutated insects,Cold War / atomic anxiety,Nonhuman / AI / fantasy,1950
+1955,Kiss Me Deadly,Dr. Soberin / criminal conspirators,Criminal,American criminal network,Atomic-age anxiety,Criminal,1950
+1955,The Big Combo,Mr. Brown,American organized crime,American organized crime,crime,Criminal,1950
+1955,The Night of the Hunter,Harry Powell,Criminal,American domestic predator,Domestic,Criminal,1950
+1955,To Catch a Thief,John Robie (misdirection),French / European criminal framing,French / European criminal framing,crime,Criminal,1950
+1956,Forbidden Planet,Morbius,American scientist / colonial,American scientist / colonial,science fiction,American domestic / social,1950
+1956,Invasion of the Body Snatchers,Pod people,Other,Alien / conformity threat,Cold War,Nonhuman / AI / fantasy,1950
+1956,The Killing,Johnny Clay (antihero),American domestic,American domestic,crime,American domestic / social,1950
+1956,The Man Who Knew Too Much,International conspirators,Criminal,International criminal conspiracy,Cold War espionage,Criminal,1950
+1956,The Searchers,Scar,Indigenous antagonist,Comanche (as portrayed in film),Western / racialized frontier portrayals,Other foreign,1950
+1957,Paths of Glory,General Mireau,Institutional,French military institution,Antiwar,Other foreign,1950
+1957,Sweet Smell of Success,J.J. Hunsecker,American media,American media,media,Corporate,1950
+1957,The Bridge on the River Kwai,Colonel Saito,Military,Japanese military,World War II,Nazi / Axis / fascist,1950
+1957,The Enemy Below,German submarine commander,Military,German military,Cold War / WWII memory,Nazi / Axis / fascist,1950
+1957,The Incredible Shrinking Man,environmental / existential threat,Nonhuman / environment,Nonhuman / environment,science fiction,Nonhuman / AI / fantasy,1950
+1958,The Big Country,Buck Hannassey,American domestic,American domestic,Western,American domestic / social,1950
+1958,The Blob,The Blob,Other,Alien organism,Cold War / science fiction,Nonhuman / AI / fantasy,1950
+1958,The Fly,scientific accident,Nonhuman / science,Nonhuman / science,science fiction,Nonhuman / AI / fantasy,1950
+1958,Touch of Evil,Hank Quinlan,Institutional,American police official,Corruption / border setting,US government / military,1950
+1959,North by Northwest,Phillip Vandamm,Spy,American posing as international espionage operative,Cold War espionage,Other foreign,1950
+1959,Rio Bravo,Nathan Burdette,American criminal,American criminal,Western,Criminal,1950
+1959,The 400 Blows,institutional authority,French institutional,French institutional,social,Other foreign,1950
+1960,Psycho,Norman Bates,Psychological,American,Domestic threat,American domestic / social,1960
+1960,The Apartment,corporate exploitation,American corporate,American corporate,corporate,Corporate,1960
+1960,The Magnificent Seven,Calvera,Criminal,Mexican bandit,Western,Criminal,1960
+1960,The Time Machine,Morlocks,Other,Fictional species,Science fiction,Nonhuman / AI / fantasy,1960
+1961,Judgment at Nuremberg,Nazi judges,Political,Nazi German,Nazi accountability,Nazi / Axis / fascist,1960
+1961,"One, Two, Three",Otto Ludwig Piffl (political antagonist),Political,East German communist,Cold War / Berlin,Soviet / Russian / communist,1960
+1961,The Guns of Navarone,German forces,Military,German military,WWII,Nazi / Axis / fascist,1960
+1961,West Side Story,gang rivalry,American domestic,American domestic,social,American domestic / social,1960
+1962,Cape Fear,Max Cady,American domestic,American domestic,crime,American domestic / social,1960
+1962,Dr. No,Dr. No,Political/other,Chinese-German scientist / international villain,Cold War,Other foreign,1960
+1962,The Longest Day,German military,German military,German military,WWII,Nazi / Axis / fascist,1960
+1962,The Manchurian Candidate,Eleanor Iselin / communist conspiracy,Political,American political conspirators; communist framing,Cold War,Soviet / Russian / communist,1960
+1963,Charade,former wartime collaborators,European / international,European / international,postwar espionage,Other foreign,1960
+1963,The Birds,The birds,Nature,Nonhuman animals,Cold War-era existential anxiety,Nonhuman / AI / fantasy,1960
+1963,The Great Escape,German prison authorities,Military,German military,WWII,Nazi / Axis / fascist,1960
+1964,Dr. Strangelove,General Jack D. Ripper,Military,American military officer,Cold War nuclear anxiety,US government / military,1960
+1964,Fail Safe,Soviet threat (and US system),Soviet / institutional,Soviet / institutional,Cold War / nuclear,Soviet / Russian / communist,1960
+1964,Goldfinger,Auric Goldfinger,Criminal,British / international criminal,Cold War era,Criminal,1960
+1964,Seven Days in May,military conspirators,American military,American military,Cold War,US government / military,1960
+1964,The Train,German officers,German military,German military,WWII,Nazi / Axis / fascist,1960
+1965,The Battle of Algiers,Colonial authorities / insurgency,Political/military,French colonial forces and Algerian insurgents,Algerian War,Other foreign,1960
+1965,The Bedford Incident,Soviet submarine / military,Soviet,Soviet,Cold War,Soviet / Russian / communist,1960
+1965,The Ipcress File,Colonel Ross / conspirators,Institutional,British intelligence establishment,Cold War espionage,Other foreign,1960
+1965,The Spy Who Came in from the Cold,East German / Soviet intelligence,Communist / East German,Communist / East German,Cold War,Soviet / Russian / communist,1960
+1965,Thunderball,SPECTRE,Criminal,International criminal organization,Cold War,Criminal,1960
+1966,Fantastic Voyage,Internal saboteur,Criminal,American domestic,Cold War science,Criminal,1960
+1966,Seconds,corporate transformation firm,American corporate,American corporate,science fiction,Corporate,1960
+1966,"The Good, the Bad and the Ugly",Angel Eyes,Criminal,American / European mercenary,Civil War-era western,Criminal,1960
+1966,The Professionals,Mexican revolutionary conflict,Mexican,Mexican,Western,Other foreign,1960
+1966,"The Russians Are Coming, the Russians Are Coming",Soviet sailors (misperceived),Soviet / Russian (comedic),Soviet / Russian (comedic),Cold War,Soviet / Russian / communist,1960
+1967,Cool Hand Luke,prison authority,American institutional,American institutional,social,US government / military,1960
+1967,In the Heat of the Night,racist local authorities (ensemble),American / racist institutions,American / racist institutions,civil rights era,American domestic / social,1960
+1967,The Dirty Dozen,Military mission antagonists (varies),Military,German military,World War II,Nazi / Axis / fascist,1960
+1967,The Graduate,family / social norms,American domestic,American domestic,social satire,American domestic / social,1960
+1967,You Only Live Twice,SPECTRE,Criminal,International criminal organization,Cold War,Criminal,1960
+1968,2001: A Space Odyssey,HAL 9000,Technology,Artificial intelligence,Technology / Cold War,Nonhuman / AI / fantasy,1960
+1968,Planet of the Apes,Human/apocalyptic system,Institutional,Human institutions / species conflict,Cold War / nuclear anxiety,Other / no clear villain,1960
+1968,The Boston Strangler,Albert DeSalvo,American domestic,American domestic,crime,American domestic / social,1960
+1968,The Green Berets,North Vietnamese forces,Military,North Vietnamese,Vietnam War,Soviet / Russian / communist,1960
+1968,The Thomas Crown Affair,Thomas Crown,American corporate / criminal,American corporate / criminal,crime,Corporate,1960
+1968,Where Eagles Dare,German military,German military,German military,WWII,Nazi / Axis / fascist,1960
+1969,Easy Rider,hostile rural Americans,American domestic,American domestic,counterculture,American domestic / social,1960
+1969,On Her Majesty’s Secret Service,Blofeld,Criminal,European criminal / SPECTRE,Cold War,Criminal,1960
+1969,The Andromeda Strain,microorganism,Nonhuman,Nonhuman,science fiction,Nonhuman / AI / fantasy,1960
+1969,The Italian Job,British criminal rivals,British criminal,British criminal,crime,Criminal,1960
+1969,The Wild Bunch,Deke Thornton,Institutional,American lawman / bounty hunter,Western / changing America,US government / military,1960
+1970,Catch-22,US military bureaucracy,American institutional,American institutional,war / satire,US government / military,1970
+1970,M*A*S*H,War / military bureaucracy,Institutional,Institutional / military,Korean War satire,US government / military,1970
+1970,Patton,German forces (film antagonistic force),Military,German military,World War II,Nazi / Axis / fascist,1970
+1970,The Molly Maguires,mine owners / police,American institutional,American institutional,labor conflict,US government / military,1970
+1970,The Omega Man,infected / cult,American domestic / nonhuman,American domestic / nonhuman,science fiction,American domestic / social,1970
+1971,A Clockwork Orange,Alex and gang,British domestic,British domestic,crime / social control,Other foreign,1970
+1971,Dirty Harry,Scorpio,Criminal,American criminal,Crime / urban anxiety,Criminal,1970
+1971,The French Connection,Alain Charnier,Criminal,French drug trafficker,Drug trafficking,Criminal,1970
+1971,The Last Picture Show,social conformity,American domestic,American domestic,social,American domestic / social,1970
+1972,Deliverance,Local assailants,Criminal,American rural antagonists,Domestic,Criminal,1970
+1972,The Candidate,political system,American institutional,American institutional,politics,US government / military,1970
+1972,The Godfather,Virgil Sollozzo,Criminal,Italian / Italian-American organized crime,Organized crime,Criminal,1970
+1972,The Poseidon Adventure,ship disaster,Nonhuman / environment,Nonhuman / environment,disaster,Nonhuman / AI / fantasy,1970
+1973,Live and Let Die,Kananga,Political/criminal,Caribbean dictator / drug trafficker,Cold War / racialized imagery,Other foreign,1970
+1973,Soylent Green,corporate state,American corporate / state,American corporate / state,dystopian,Corporate,1970
+1973,The Exorcist,Pazuzu,Supernatural,Supernatural entity,Cultural / religious anxiety,Nonhuman / AI / fantasy,1970
+1973,The Sting,Doyle Lonnegan,American organized crime,American organized crime,crime,Criminal,1970
+1974,Chinatown,Noah Cross,Corporate,American elite / businessman,Watergate-era distrust,Corporate,1970
+1974,The Conversation,surveillance institution,American institutional,American institutional,surveillance,US government / military,1970
+1974,The Man with the Golden Gun,Scaramanga,Criminal,International assassin,Cold War,Criminal,1970
+1974,The Parallax View,Corporate/political conspiracy,Institutional,American institutional conspiracy,Political paranoia,US government / military,1970
+1974,The Texas Chain Saw Massacre,family,American domestic,American domestic,horror,American domestic / social,1970
+1975,Dog Day Afternoon,bank / law system,American institutional,American institutional,crime,US government / military,1970
+1975,Jaws,The shark,Nature,Nonhuman animal,Environmental / public safety fears,Nonhuman / AI / fantasy,1970
+1975,The Man Who Would Be King,British imperial ambition,British colonial,British colonial,imperialism,Other foreign,1970
+1975,Three Days of the Condor,CIA conspiracy,Institutional,American intelligence institution,Cold War,US government / military,1970
+1976,All the President’s Men,Watergate conspiracy,American institutional,American institutional,politics,US government / military,1970
+1976,Marathon Man,Szell,Political/criminal,Nazi war criminal,Postwar Nazi memory,Nazi / Axis / fascist,1970
+1976,Network,Corporate television leadership,Corporate,American corporate elite,Corporate power / media,Corporate,1970
+1976,Taxi Driver,Street / political violence,Criminal,American domestic,Domestic,Criminal,1970
+1976,The Omen,demonic forces,Nonhuman / supernatural,Nonhuman / supernatural,religion / horror,Nonhuman / AI / fantasy,1970
+1977,Close Encounters of the Third Kind,Alien unknown (not villain),Nonhuman,Nonhuman,science fiction,Nonhuman / AI / fantasy,1970
+1977,Star Wars,Darth Vader,Political/military,Galactic Empire / fictional regime,Cold War allegory,Nonhuman / AI / fantasy,1970
+1977,The Gauntlet,police corruption,American institutional,American institutional,police,US government / military,1970
+1977,The Spy Who Loved Me,Stromberg,Political,International extremist,Cold War,Other foreign,1970
+1978,Invasion of the Body Snatchers,pod people,Nonhuman,Nonhuman,science fiction,Nonhuman / AI / fantasy,1970
+1978,Superman,Lex Luthor,Corporate,American businessman,Corporate power,Corporate,1970
+1978,The Boys from Brazil,Josef Mengele,Political,Nazi,Nazi legacy,Nazi / Axis / fascist,1970
+1978,The Deer Hunter,Vietnamese forces as depicted,Vietnamese / wartime portrayal,Vietnamese / wartime portrayal,Vietnam War,Soviet / Russian / communist,1970
+1979,Alien,Xenomorph / corporate agenda,Nonhuman / corporate,Nonhuman / corporate,science fiction,Nonhuman / AI / fantasy,1970
+1979,Apocalypse Now,Colonel Kurtz,Military,American military officer,Vietnam War,US government / military,1970
+1979,Moonraker,Hugo Drax,Corporate,British / international corporate extremist,Cold War,Corporate,1970
+1979,The China Syndrome,nuclear plant executives,American corporate,American corporate,nuclear anxiety,Corporate,1970
+1979,The Warriors,gangs,American domestic,American domestic,crime,American domestic / social,1970
+1980,The Blues Brothers,Illinois Nazis,Political,American neo-Nazis,Domestic extremism,Nazi / Axis / fascist,1980
+1980,The Empire Strikes Back,Darth Vader,Political/military,Galactic Empire / fictional regime,Cold War allegory,Nonhuman / AI / fantasy,1980
+1980,The Fog,supernatural,Nonhuman,Nonhuman,horror,Nonhuman / AI / fantasy,1980
+1980,The Shining,Jack Torrance,American domestic,American domestic,horror,American domestic / social,1980
+1981,Escape from New York,Duke,Criminal,American criminal,Domestic dystopia,Criminal,1980
+1981,For Your Eyes Only,Aristotle Kristatos,Greek / international,Greek / international,Cold War / espionage,Other foreign,1980
+1981,Raiders of the Lost Ark,Nazi expedition,Military/political,Nazi German,World War II / Nazi imagery,Nazi / Axis / fascist,1980
+1981,Thief,organized crime,American domestic,American domestic,crime,American domestic / social,1980
+1982,Firefox,Soviet military,Military,Soviet,Cold War,Soviet / Russian / communist,1980
+1982,First Blood,Sheriff Will Teasle,Institutional,American law enforcement,Veterans / domestic conflict,US government / military,1980
+1982,Rambo: First Blood,Sheriff Teasle,American institutional,American institutional,domestic,US government / military,1980
+1982,The Thing,alien organism,Nonhuman,Nonhuman,Cold War / horror,Nonhuman / AI / fantasy,1980
+1983,Octopussy,Khan / Orlov,Political,Soviet-linked conspirators,Cold War,Soviet / Russian / communist,1980
+1983,Scarface,Tony Montana,Criminal,Cuban immigrant criminal (character),Immigration / crime,Criminal,1980
+1983,The Dead Zone,Greg Stillson,American political,American political,politics,US government / military,1980
+1983,WarGames,Computer system / military escalation,Technology,American military-technology system,Cold War nuclear anxiety,US government / military,1980
+1984,Beverly Hills Cop,Victor Maitland,American corporate / criminal,American corporate / criminal,crime,Corporate,1980
+1984,Ghostbusters,Gozer,Nonhuman / supernatural,Nonhuman / supernatural,fantasy,Nonhuman / AI / fantasy,1980
+1984,Indiana Jones and the Temple of Doom,Mola Ram,Indian cult portrayal,Indian cult portrayal,colonial / adventure,Other foreign,1980
+1984,Red Dawn,Soviet-led invading forces,Military,Soviet / allied communist forces,Cold War,Soviet / Russian / communist,1980
+1984,The Terminator,Terminator,Other,Artificial intelligence / machine,Technology,Nonhuman / AI / fantasy,1980
+1985,Commando,Arius,Political,Foreign dictator / mercenary,Cold War,Other foreign,1980
+1985,Rambo: First Blood Part II,Vietnamese / Soviet forces,Military,Vietnamese and Soviet military,Vietnam War / Cold War,Soviet / Russian / communist,1980
+1985,Rocky IV,Ivan Drago,National/athletic,Soviet,Cold War,Soviet / Russian / communist,1980
+1985,The Color Purple,Albert,American domestic,American domestic,social,American domestic / social,1980
+1985,The Goonies,Fratelli family,American domestic / criminal,American domestic / criminal,crime,American domestic / social,1980
+1986,Aliens,Xenomorphs / corporate betrayal,Other / corporate,Alien / American corporate,Science fiction,Nonhuman / AI / fantasy,1980
+1986,Platoon,Vietnamese forces as depicted,Vietnamese,Vietnamese,Vietnam War,Soviet / Russian / communist,1980
+1986,The Delta Force,Middle Eastern hijackers,Middle Eastern,Middle Eastern,terrorism,Middle Eastern / Arab-coded,1980
+1986,The Name of the Rose,religious authorities,European institutional,European institutional,religion,Other foreign,1980
+1986,Top Gun,Soviet-aligned opposing pilots (unnamed),Military,Soviet-aligned military,Cold War,Soviet / Russian / communist,1980
+1987,Lethal Weapon,drug smugglers / cartel,International criminal,International criminal,crime,Criminal,1980
+1987,Predator,Predator,Other,Alien hunter,Science fiction,Nonhuman / AI / fantasy,1980
+1987,Robocop,corporate executives,American corporate,American corporate,technology,Corporate,1980
+1987,The Living Daylights,Brad Whitaker,Criminal,American arms dealer,Cold War arms trade,Criminal,1980
+1987,Wall Street,Gordon Gekko,American corporate,American corporate,finance,Corporate,1980
+1988,Die Hard,Hans Gruber,Criminal,German criminal,Late Cold War / international crime,Criminal,1980
+1988,Mississippi Burning,racist authorities,American / racist institutions,American / racist institutions,civil rights,American domestic / social,1980
+1988,Rambo III,Soviet forces,Soviet,Soviet,Cold War / Afghanistan,Soviet / Russian / communist,1980
+1988,Red Heat,Viktor Rostavili,Criminal,Soviet criminal,Cold War,Criminal,1980
+1988,The Naked Gun,Vincent Ludwig,American corporate / criminal,American corporate / criminal,crime,Corporate,1980
+1988,They Live,alien ruling class,Nonhuman / allegorical,Nonhuman / allegorical,consumerism,Nonhuman / AI / fantasy,1980
+1989,Batman,Joker,American domestic,American domestic,crime,American domestic / social,1980
+1989,Glory,Confederate forces,American / Confederate,American / Confederate,Civil War,American domestic / social,1980
+1989,Indiana Jones and the Last Crusade,Nazis,Military/political,Nazi German,World War II / Nazi imagery,Nazi / Axis / fascist,1980
+1989,Licence to Kill,Franz Sanchez,Criminal,Latin American drug cartel boss,Drug war imagery,Criminal,1980
+1989,The Abyss,human / military antagonism,American military,American military,Cold War,US government / military,1980
+1990,Die Hard 2,Colonel Stuart,Military,American military rogue,Domestic,US government / military,1990
+1990,Goodfellas,Jimmy Conway,Criminal,American / Irish-American organized crime,Organized crime,Criminal,1990
+1990,Misery,Annie Wilkes,American domestic,American domestic,psychological thriller,American domestic / social,1990
+1990,Presumed Innocent,legal conspiracy,American institutional,American institutional,law,US government / military,1990
+1990,The Hunt for Red October,Soviet military (conflicted),Soviet,Soviet,Cold War,Soviet / Russian / communist,1990
+1991,Boyz n the Hood,structural / local violence,American domestic,American domestic,social,American domestic / social,1990
+1991,JFK,conspiracy (multiple),American institutional,American institutional,political conspiracy,US government / military,1990
+1991,Point Break,bank robbers,American domestic,American domestic,crime,American domestic / social,1990
+1991,Terminator 2: Judgment Day,T-1000,Technology,Artificial intelligence / machine,Technology / dystopia,Nonhuman / AI / fantasy,1990
+1991,The Rocketeer,Neville Sinclair,Political,British / Nazi-linked agent,Nazi legacy,Nazi / Axis / fascist,1990
+1992,A Few Good Men,Colonel Jessup,American military,American military,military,US government / military,1990
+1992,Aladdin,Jafar,Arab-coded / fictional,Arab-coded / fictional,fantasy,Middle Eastern / Arab-coded,1990
+1992,Patriot Games,IRA terrorists,Political,Irish nationalist militants,Northern Ireland,Other foreign,1990
+1992,Under Siege,William Strannix,Military/criminal,American former military / mercenary,Post-Cold War action,US government / military,1990
+1992,Unforgiven,Sheriff Little Bill,American institutional,American institutional,Western,US government / military,1990
+1993,Cliffhanger,international criminals,European / international,European / international,crime,Other foreign,1990
+1993,Demolition Man,Simon Phoenix,American domestic,American domestic,dystopian,American domestic / social,1990
+1993,Falling Down,Various / social antagonists; no singular villain,Ambiguous,Mixed / not a clear identity group,Social conflict,Other / no clear villain,1990
+1993,Philadelphia,discrimination,American institutional,American institutional,social,US government / military,1990
+1993,Schindler’s List,Nazi officers,Nazi / German,Nazi / German,WWII,Nazi / Axis / fascist,1990
+1994,Clear and Present Danger,Colombian cartel / corrupt officials,Criminal/institutional,Colombian drug cartel and US institutional actors,Drug war,Criminal,1990
+1994,Natural Born Killers,Mickey and Mallory,American domestic,American domestic,crime,American domestic / social,1990
+1994,Speed,Howard Payne,American domestic,American domestic,crime,American domestic / social,1990
+1994,The Lion King,Scar,Other,Fictional animal,Animated allegory,Nonhuman / AI / fantasy,1990
+1994,True Lies,Salim Abu Aziz,Terrorist,Arab / Middle Eastern terrorist (film portrayal),1990s terrorism representation,Middle Eastern / Arab-coded,1990
+1995,Crimson Tide,Captain Ramsey,American military,American military,military,US government / military,1990
+1995,Die Hard with a Vengeance,Simon Gruber,Criminal,European criminal,Post-Cold War,Criminal,1990
+1995,GoldenEye,Alec Trevelyan,Spy,British former intelligence agent,Post-Cold War espionage,Other foreign,1990
+1995,Heat,criminal crew,American domestic,American domestic,crime,American domestic / social,1990
+1995,The Usual Suspects,Keyser Söze,International criminal,International criminal,crime,Criminal,1990
+1996,Executive Decision,terrorists,Middle Eastern,Middle Eastern,terrorism,Middle Eastern / Arab-coded,1990
+1996,Fargo,criminals,American domestic,American domestic,crime,American domestic / social,1990
+1996,Independence Day,Alien invaders,Sci-fi,Nonhuman extraterrestrial,Post-Cold War / global threat,Nonhuman / AI / fantasy,1990
+1996,Mission: Impossible,Jim Phelps,American intelligence,American intelligence,institutional betrayal,US government / military,1990
+1996,The Rock,Francis Hummel,Military,American military rogue,Domestic,US government / military,1990
+1997,Air Force One,Ivan Korshunov,Terrorist,Russian,Post-Cold War Russia,Soviet / Russian / communist,1990
+1997,Face/Off,Castor Troy,American domestic,American domestic,crime,American domestic / social,1990
+1997,L.A. Confidential,police corruption,American institutional,American institutional,police,US government / military,1990
+1997,The Fifth Element,Zorg,European / corporate,European / corporate,science fiction,Corporate,1990
+1997,Tomorrow Never Dies,Elliot Carver,Corporate,British media mogul,Media / geopolitical manipulation,Corporate,1990
+1998,Enemy of the State,Thomas Reynolds,Institutional,American NSA / institutional,Surveillance,US government / military,1990
+1998,Rush Hour,Chinese criminal network,Chinese,Chinese,crime,Criminal,1990
+1998,Saving Private Ryan,German forces,German military,German military,WWII,Nazi / Axis / fascist,1990
+1998,The Big Lebowski,German nihilists,Criminal,German,Post-Cold War,Criminal,1990
+1998,The Siege,terrorist cells,Middle Eastern-coded,Middle Eastern-coded,terrorism,Middle Eastern / Arab-coded,1990
+1998,The Truman Show,Christof,American corporate,American corporate,media,Corporate,1990
+1998,The X-Files: Fight the Future,The Syndicate / alien conspirators,Conspiracy,American institutional conspirators / extraterrestrial,Conspiracy culture,US government / military,1990
+1999,Fight Club,Tyler Durden,American domestic,American domestic,social critique,American domestic / social,1990
+1999,The Insider,corporate tobacco,American corporate,American corporate,corporate,Corporate,1990
+1999,The Matrix,Agent Smith,Technology,Artificial intelligence / system,Millennial technological anxiety,Nonhuman / AI / fantasy,1990
+1999,The Mummy,Imhotep,Egyptian / supernatural,Egyptian / supernatural,fantasy,Nonhuman / AI / fantasy,1990
+1999,The World Is Not Enough,Elektra King,European corporate,European corporate,espionage,Corporate,1990
+1999,Three Kings,Iraqi forces / opportunists,Military,Iraqi military and American opportunism,Gulf War aftermath,Middle Eastern / Arab-coded,1990
+2000,Erin Brockovich,corporate polluters,American corporate,American corporate,environment,Corporate,2000
+2000,Gladiator,Commodus,Political,Roman,Historical,Other foreign,2000
+2000,Mission: Impossible 2,Sean Ambrose,Spy,British former intelligence operative,Post-Cold War action,Other foreign,2000
+2000,The Patriot,British forces,British military,British military,American Revolution,Other foreign,2000
+2000,Traffic,drug organizations,Mexican / American criminal,Mexican / American criminal,drug trade,Criminal,2000
+2001,Behind Enemy Lines,Serbian forces,Military,Serbian military,Balkan conflict,Other foreign,2000
+2001,Spy Game,Chinese intelligence,Chinese,Chinese,espionage,Soviet / Russian / communist,2000
+2001,The Fast and the Furious,criminal street racers,American domestic,American domestic,crime,American domestic / social,2000
+2001,The Lord of the Rings: The Fellowship of the Ring,Sauron,Fictional / supernatural,Fictional / supernatural,fantasy,Nonhuman / AI / fantasy,2000
+2001,The Mummy Returns,Imhotep,Other,Ancient Egyptian supernatural antagonist,Adventure / Orientalist framing,Nonhuman / AI / fantasy,2000
+2001,Training Day,Alonzo Harris,Institutional,American corrupt police officer,Policing / crime,US government / military,2000
+2002,Die Another Day,Gustav Graves,Political,British / North Korean-linked antagonist,Post-9/11 era,Soviet / Russian / communist,2000
+2002,Gangs of New York,Bill the Butcher,American domestic,American domestic,historical / nativism,American domestic / social,2000
+2002,Minority Report,Lamar Burgess,American institutional,American institutional,surveillance,US government / military,2000
+2002,The Bourne Identity,CIA,American institutional,American institutional,espionage,US government / military,2000
+2002,The Sum of All Fears,Neo-Nazi terrorists,Terrorist,Neo-Nazi,Post-9/11 / terrorism,Nazi / Axis / fascist,2000
+2003,Bad Boys II,Johnny Tapia,Criminal,Cuban / drug trafficking portrayal,Drug trafficking,Criminal,2000
+2003,Kill Bill: Vol. 1,O-Ren Ishii / Deadly Viper,Japanese / international,Japanese / international,crime,Other foreign,2000
+2003,Mystic River,institutional / personal,American domestic,American domestic,crime,American domestic / social,2000
+2003,The Italian Job,Steve Frazelli,Criminal,American criminal,Crime / heist,Criminal,2000
+2003,The League of Extraordinary Gentlemen,Moriarty,British,British,fictional,Other foreign,2000
+2004,Collateral,Vincent,American domestic,American domestic,crime,American domestic / social,2000
+2004,Spider-Man 2,Doctor Octopus,American scientist,American scientist,science fiction,American domestic / social,2000
+2004,Team America: World Police,Kim Jong-il,Political,North Korean leader,Post-9/11 satire,Soviet / Russian / communist,2000
+2004,The Bourne Supremacy,CIA leadership / Pamela Landy-era institutional antagonists,Institutional,American intelligence institutions,War on Terror / surveillance,US government / military,2000
+2004,Troy,Greek / Trojan antagonists,Ancient Greek,Ancient Greek,historical,Other foreign,2000
+2005,Batman Begins,Ra’s al Ghul,International / Middle Eastern-coded,International / Middle Eastern-coded,terrorism,Middle Eastern / Arab-coded,2000
+2005,Lord of War,arms dealer,Eastern European,Eastern European,arms trade,Other foreign,2000
+2005,Munich,Targeted militants / state actors,Political,Israeli and Palestinian conflict actors,Arab-Israeli conflict,Middle Eastern / Arab-coded,2000
+2005,Syriana,Oil / political corporate conspirators,Corporate/political,American and international corporate/political elite,War on Terror / oil geopolitics,Corporate,2000
+2005,War of the Worlds,alien invaders,Nonhuman,Nonhuman,science fiction,Nonhuman / AI / fantasy,2000
+2006,Blood Diamond,diamond networks,African / international,African / international,conflict,Other foreign,2000
+2006,Borat,satirical stereotypes (not conventional villain),Satirical,Satirical,satire,Other / no clear villain,2000
+2006,Casino Royale,Le Chiffre,Criminal,International financier / criminal,Post-9/11 global finance,Criminal,2000
+2006,The Departed,Frank Costello,American domestic,American domestic,crime,American domestic / social,2000
+2006,United 93,Hijackers,Political,Al-Qaeda / Islamist extremist,9/11,Middle Eastern / Arab-coded,2000
+2007,American Gangster,Frank Lucas,American domestic,American domestic,crime,American domestic / social,2000
+2007,No Country for Old Men,Anton Chigurh,American domestic,American domestic,crime,American domestic / social,2000
+2007,The Bourne Ultimatum,CIA program,American institutional,American institutional,espionage,US government / military,2000
+2007,The Kingdom,Terrorist cell (film portrayal),Terrorist,Saudi / Middle Eastern terrorist (film portrayal),War on Terror,Middle Eastern / Arab-coded,2000
+2007,There Will Be Blood,Daniel Plainview,American corporate,American corporate,corporate power,Corporate,2000
+2007,Transformers,Decepticons,Other,Alien machines,Technology,Nonhuman / AI / fantasy,2000
+2008,Body of Lies,terrorist network,Middle Eastern,Middle Eastern,terrorism,Middle Eastern / Arab-coded,2000
+2008,Iron Man,Obadiah Stane,American corporate,American corporate,corporate power,Corporate,2000
+2008,Taken,Human traffickers,Criminal,Albanian / international criminal network,Trafficking,Criminal,2000
+2008,The Dark Knight,The Joker,Criminal,American / identity not ethnically defined,Urban insecurity / terrorism metaphor debates,Criminal,2000
+2008,WALL-E,Buy n Large,American corporate,American corporate,technology,Corporate,2000
+2009,Avatar,Colonel Miles Quaritch,Military/corporate,American military / corporate agent,War / imperialism allegory,US government / military,2000
+2009,Inglourious Basterds,Nazis,Nazi / German,Nazi / German,WWII,Nazi / Axis / fascist,2000
+2009,Star Trek,Romulan,Fictional / alien,Fictional / alien,science fiction,Nonhuman / AI / fantasy,2000
+2009,The Hurt Locker,Insurgents / bomb threats,Military,Iraqi insurgents,Iraq War,Middle Eastern / Arab-coded,2000
+2009,The International,bank,European corporate,European corporate,finance,Corporate,2000
+2010,Iron Man 2,Ivan Vanko,National/individual,Russian,Post-Cold War Russian stereotype,Soviet / Russian / communist,2010
+2010,The Expendables,Garcza,Political,Latin American dictator,Action genre,Other foreign,2010
+2010,The Social Network,institutional / legal conflict,American institutional,American institutional,technology,US government / military,2010
+2010,The Town,criminal crew,American domestic,American domestic,crime,American domestic / social,2010
+2011,Captain America: The First Avenger,Red Skull / HYDRA,Nazi / German,Nazi / German,WWII,Nazi / Axis / fascist,2010
+2011,Contagion,virus,Nonhuman / disease,Nonhuman / disease,pandemic,Nonhuman / AI / fantasy,2010
+2011,Fast Five,Hernan Reyes,Criminal,Brazilian crime boss,Transnational crime,Criminal,2010
+2011,Mission: Impossible – Ghost Protocol,Kurt Hendricks,Political/terrorist,Swedish scientist / nuclear extremist,Nuclear security,Other foreign,2010
+2011,The Girl with the Dragon Tattoo,Martin Vanger,Swedish domestic,Swedish domestic,crime,Other foreign,2010
+2012,Argo,Iranian revolutionary authorities,Iranian,Iranian,Iran hostage crisis,Middle Eastern / Arab-coded,2010
+2012,Lincoln,Confederate opposition,American / Confederate,American / Confederate,Civil War,American domestic / social,2010
+2012,Skyfall,Raoul Silva,Institutional,Former intelligence operative,Cyber / intelligence,Other foreign,2010
+2012,The Dark Knight Rises,Bane,International / ambiguous,International / ambiguous,terrorism,Other foreign,2010
+2012,Zero Dark Thirty,Al-Qaeda figures (composite depiction),Terrorist,Arab / Muslim extremist (film portrayal),Post-9/11,Middle Eastern / Arab-coded,2010
+2013,Fast & Furious 6,Owen Shaw,Criminal,British criminal,Transnational crime,Criminal,2010
+2013,Olympus Has Fallen,North Korean terrorists,Political,North Korean,Geopolitical threat,Soviet / Russian / communist,2010
+2013,Prisoners,kidnapping network,American domestic,American domestic,crime,American domestic / social,2010
+2013,The Wolf of Wall Street,Jordan Belfort,American corporate / financial,American corporate / financial,finance,Corporate,2010
+2013,White House Down,Ethan West,Domestic extremist,American domestic conspirator,Domestic political violence,American domestic / social,2010
+2013,World War Z,zombies,Nonhuman,Nonhuman,pandemic,Nonhuman / AI / fantasy,2010
+2014,American Sniper,Iraqi insurgents,Military,Iraqi insurgents,Iraq War,Middle Eastern / Arab-coded,2010
+2014,Captain America: The Winter Soldier,HYDRA,American / fascist organization,American / fascist organization,surveillance,Nazi / Axis / fascist,2010
+2014,John Wick,Russian organized crime,Russian,Russian,crime,Soviet / Russian / communist,2010
+2014,Nightcrawler,Lou Bloom,American domestic,American domestic,media,American domestic / social,2010
+2014,The Equalizer,Vladimir Pushkin,Criminal,Russian organized crime figure,Russian organized crime trope,Criminal,2010
+2014,The Interview,North Korean leadership,North Korean,North Korean,satire / geopolitics,Soviet / Russian / communist,2010
+2015,Bridge of Spies,Soviet intelligence,Soviet,Soviet,Cold War,Soviet / Russian / communist,2010
+2015,Mad Max: Fury Road,Immortan Joe,Australian / fictional,Australian / fictional,dystopian,Other foreign,2010
+2015,Sicario,Mexican cartel,Criminal,Mexican cartel,Drug war / border,Criminal,2010
+2015,Spectre,Franz Oberhauser,Criminal,European / international criminal,Global surveillance / espionage,Criminal,2010
+2015,The Big Short,financial institutions,American corporate,American corporate,financial crisis,Corporate,2010
+2016,Captain America: Civil War,Zemo,Political,Eastern European,Global security,Other foreign,2010
+2016,Hell or High Water,financial institutions,American corporate,American corporate,finance,Corporate,2010
+2016,Jason Bourne,Robert Dewey,Institutional,American intelligence official,Surveillance / state power,US government / military,2010
+2016,London Has Fallen,Terrorists,Political,Middle Eastern / transnational terrorist portrayal,War on Terror,Middle Eastern / Arab-coded,2010
+2016,Rogue One,Galactic Empire,Fictional authoritarian,Fictional authoritarian,science fiction,Nonhuman / AI / fantasy,2010
+2016,The Accountant,criminal / corporate networks,American corporate / criminal,American corporate / criminal,crime,Corporate,2010
+2017,American Made,Pablo Escobar / cartel network (secondary antagonist),Criminal,Colombian cartel,Drug war,Criminal,2010
+2017,Get Out,white liberal antagonists,American domestic / racial,American domestic / racial,social,American domestic / social,2010
+2017,The Fate of the Furious,Cipher,Criminal,International cybercriminal,Cybercrime,Criminal,2010
+2017,The Post,government secrecy,American institutional,American institutional,press / government,US government / military,2010
+2017,War for the Planet of the Apes,Colonel,Military,American military,Institutional,US government / military,2010
+2017,Wonder Woman,Ares,Nonhuman / supernatural,Nonhuman / supernatural,war,Nonhuman / AI / fantasy,2010
+2018,BlacKkKlansman,Ku Klux Klan,American / white supremacist,American / white supremacist,domestic extremism,American domestic / social,2010
+2018,Black Panther,Erik Killmonger,Political/individual,African-American / African diaspora,Race / colonialism / diaspora,American domestic / social,2010
+2018,Mission: Impossible – Fallout,Solomon Lane,Political,International extremist,Terrorism,Other foreign,2010
+2018,Roma,social / institutional antagonism,Mexican domestic,Mexican domestic,social class,Other foreign,2010
+2018,The Incredibles 2,Screenslaver,American domestic,American domestic,technology,American domestic / social,2010
+2019,John Wick: Chapter 3,High Table,Criminal,International criminal organization,Transnational crime,Criminal,2010
+2019,Joker,Arthur Fleck,Psychological,American,Social inequality / domestic alienation,American domestic / social,2010
+2019,Knives Out,family / corporate,American domestic,American domestic,wealth,American domestic / social,2010
+2019,Once Upon a Time in Hollywood,Manson group,American domestic,American domestic,crime,American domestic / social,2010
+2019,Spider-Man: Far From Home,Mysterio,American domestic,American domestic,technology / media,American domestic / social,2010
+2019,The Irishman,organized crime,American domestic,American domestic,crime,American domestic / social,2010
+2020,Extraction,Indian drug lord,Indian,Indian,crime,Other foreign,2020
+2020,Promising Young Woman,men / institutions,American domestic,American domestic,gender / institutions,American domestic / social,2020
+2020,Tenet,Andrei Sator,National/individual,Russian,Contemporary geopolitical thriller,Soviet / Russian / communist,2020
+2020,The Hunt,elite conspirators,American domestic,American domestic,political satire,American domestic / social,2020
+2020,The Invisible Man,Adrian Griffin,American domestic / corporate,American domestic / corporate,gender / control,American domestic / social,2020
+2020,The Old Guard,Steven Merrick,Corporate,American corporate,Corporate power,Corporate,2020
+2021,Dune,House Harkonnen,Fictional / imperial,Fictional / imperial,science fiction,Nonhuman / AI / fantasy,2020
+2021,No Time to Die,Safin,Individual / international,Russian-born / international antagonist,Contemporary espionage,Other foreign,2020
+2021,The Card Counter,military / institutional legacy,American institutional,American institutional,war / trauma,US government / military,2020
+2021,The Power of the Dog,Phil Burbank,American domestic,American domestic,Western,American domestic / social,2020
+2021,The Suicide Squad,Thinker / government,Institutional/other,American government / alien,State power,US government / military,2020
+2022,Black Adam,Intergang / forces,American / fictional,American / fictional,superhero,American domestic / social,2020
+2022,Glass Onion,Miles Bron,American corporate,American corporate,technology / wealth,Corporate,2020
+2022,Nope,spectacle / exploitation,American corporate,American corporate,media,Corporate,2020
+2022,The Batman,Riddler,Criminal,American domestic,Domestic corruption,Criminal,2020
+2022,Top Gun: Maverick,Unnamed opposing force,Military,Unspecified foreign military,Contemporary geopolitical ambiguity,Other foreign,2020
+2023,John Wick: Chapter 4,Marquis de Gramont,French,French,crime,Other foreign,2020
+2023,Killers of the Flower Moon,white settler / corporate conspirators,American / white,American / white,colonial violence,American domestic / social,2020
+2023,Mission: Impossible – Dead Reckoning Part One,The Entity,Technology,Artificial intelligence,AI / technology anxieties,Nonhuman / AI / fantasy,2020
+2023,Oppenheimer,Institutional pressures / Strauss,Institutional,American political institutions,Nuclear politics,US government / military,2020
+2023,The Creator,US military / AI,American institutional / AI,American institutional / AI,AI / war,US government / military,2020
+2024,Civil War,Various armed factions / no singular ethnic antagonist,Domestic conflict,American domestic factions,Polarization / domestic conflict,American domestic / social,2020
+2024,Deadpool & Wolverine,Cassandra Nova,Nonhuman / supernatural,Nonhuman / supernatural,superhero,Nonhuman / AI / fantasy,2020
+2024,Dune: Part Two,House Harkonnen,Fictional / imperial,Fictional / imperial,science fiction,Nonhuman / AI / fantasy,2020
+2024,The Apprentice,Donald Trump (portrayal),American political,American political,politics,US government / military,2020
+2024,The Beekeeper,Corporate / criminal network,Corporate/criminal,American corporate and criminal,Institutional corruption,Corporate,2020
+2024,The Ministry of Ungentlemanly Warfare,Nazi forces,Nazi / German,Nazi / German,WWII,Nazi / Axis / fascist,2020
+2025,A House of Dynamite,Nuclear crisis / decision-making system,Institutional,Institutional / state actors,Nuclear threat / geopolitics,US government / military,2020
+2025,A Minecraft Movie,antagonistic forces,Fictional / nonhuman,Fictional / nonhuman,fantasy,Nonhuman / AI / fantasy,2020
+2025,Captain America: Brave New World,Samuel Sterns / political conspiracy,Institutional,American political and institutional,Contemporary politics,US government / military,2020
+2025,Mission: Impossible – The Final Reckoning,The Entity,Other,Artificial intelligence,AI / technology,Nonhuman / AI / fantasy,2020
+2025,One Battle After Another,antagonists / state,American institutional,American institutional,politics,US government / military,2020
+2025,Superman,Lex Luthor,American corporate,American corporate,corporate / superhero,Corporate,2020
